@@ -317,4 +317,4 @@ That will allow:
 
 ## Status
 
-This repository is under active development. The current implementation intentionally separates simple ROS 2 concepts from bench-tested hardware control so that each layer can be validated before they are integrated into the complete robotic arm.
+This repository is under active development. The current implementation intentionally separates simple ROS 2 concepts from bench-tested hardware control so that each layer can be validated before they are integrated into the complete robotic arm
